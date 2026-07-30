@@ -1,0 +1,6 @@
+{
+  "name": "Accredian Enterprise",
+  "description": "Accredian Enterprise - Workforce AI & Tech Upskilling Platform with custom program tracks, ROI calculator, and lead capture API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
